@@ -4,6 +4,16 @@ Notvorrat planen, verwalten und im Blick behalten. Offline, ohne Konto, ohne Wer
 
 > Keine amtliche Anwendung. Im Ernstfall gelten die Anweisungen der Behörden.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/uebersicht.png" width="160" alt="Übersicht mit Reichweite in Tagen">
+  <img src="docs/screenshots/vorrat.png" width="160" alt="Vorratsliste mit Ablaufdaten">
+  <img src="docs/screenshots/checklisten.png" width="160" alt="Checklisten">
+  <img src="docs/screenshots/einkaufsliste.png" width="160" alt="Einkaufsliste mit fehlenden Mengen">
+  <img src="docs/screenshots/uebersicht-dunkel.png" width="160" alt="Übersicht im Dark Mode">
+</p>
+
 ## Funktionen
 
 - Haushaltsprofil und Bedarf für 3–28 Tage auf Basis der BLE-Vorratstabelle
@@ -25,6 +35,7 @@ flutter pub get
 flutter run
 flutter test
 (cd packages/core_calc && dart test)
+flutter test --update-goldens tool/screenshots_test.dart   # Screenshots neu erzeugen
 dart run build_runner build   # nach Änderungen an lib/data/database.dart
 ```
 
