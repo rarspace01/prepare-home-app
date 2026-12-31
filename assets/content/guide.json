@@ -1,0 +1,180 @@
+{
+ "version": 1,
+ "topics": [
+  {
+   "id": "emergency",
+   "title": {
+    "de": "Notruf und erste Schritte",
+    "en": "Emergency calls and first steps"
+   },
+   "steps": {
+    "de": [
+     "Bei Gefahr für Leib und Leben: 112 (Feuerwehr, Rettungsdienst). Polizei: 110.",
+     "Ärztlicher Bereitschaftsdienst ohne Lebensgefahr: 116 117.",
+     "Am Telefon nennen: Wo ist es passiert? Was ist passiert? Wie viele Betroffene? Dann auf Rückfragen warten.",
+     "Ruhe bewahren, Überblick verschaffen, erst dann handeln. Eigene Sicherheit geht vor.",
+     "Den Anweisungen von Behörden und Einsatzkräften folgen, auch wenn sie von dieser App abweichen."
+    ],
+    "en": [
+     "Danger to life: 112 (fire and ambulance, EU-wide). Police in Germany: 110.",
+     "Non-life-threatening medical help in Germany: 116 117.",
+     "Say on the phone: Where did it happen? What happened? How many people are affected? Then wait for questions.",
+     "Stay calm, get an overview, then act. Your own safety comes first.",
+     "Follow instructions from authorities and emergency services, even if they differ from this app."
+    ]
+   }
+  },
+  {
+   "id": "power",
+   "title": {
+    "de": "Stromausfall",
+    "en": "Power cut"
+   },
+   "steps": {
+    "de": [
+     "Prüfen, ob nur die eigene Wohnung betroffen ist: Sicherungskasten, Treppenhaus, Nachbarn.",
+     "Herd, Bügeleisen und andere Hitzequellen ausschalten, empfindliche Geräte vom Netz trennen.",
+     "Kühl- und Gefrierschrank möglichst geschlossen lassen. Zuerst Gekühltes, dann Aufgetautes verbrauchen.",
+     "Taschenlampe statt Kerze bevorzugen. Kerzen nie unbeaufsichtigt lassen.",
+     "Niemals mit Grill, Gaskocher oder Notstromerzeuger in Innenräumen arbeiten: Es droht eine tödliche Kohlenmonoxid-Vergiftung.",
+     "Handy sparsam nutzen: Energiesparmodus, kurze Nachrichten statt Anrufe.",
+     "Nach älteren oder pflegebedürftigen Menschen in der Nachbarschaft sehen."
+    ],
+    "en": [
+     "Check whether only your home is affected: fuse box, staircase, neighbours.",
+     "Switch off the cooker, iron and other heat sources and unplug sensitive devices.",
+     "Keep the fridge and freezer closed as much as possible. Use chilled food first, then thawed food.",
+     "Prefer a torch to candles. Never leave candles unattended.",
+     "Never use a barbecue, gas stove or generator indoors: carbon monoxide poisoning can be fatal.",
+     "Save phone battery: power-saving mode, short messages instead of calls.",
+     "Look in on older people and people in need of care nearby."
+    ]
+   }
+  },
+  {
+   "id": "water",
+   "title": {
+    "de": "Wasserausfall und Hygiene",
+    "en": "Water outage and hygiene"
+   },
+   "steps": {
+    "de": [
+     "Solange noch Wasser fließt: saubere Behälter, Eimer und Badewanne füllen.",
+     "Trinkwasser und Brauchwasser deutlich getrennt halten und beschriften.",
+     "Trinkwasser zuerst zum Trinken und Kochen verwenden. Zum Spülen der Toilette reicht Brauchwasser.",
+     "Gibt es eine Abkochempfehlung, Wasser sprudelnd aufkochen und die Hinweise des Versorgers beachten.",
+     "Wasser sparen: Feuchttücher, Einweggeschirr, wenig Töpfe.",
+     "Hände vor dem Essen und nach der Toilette reinigen oder desinfizieren."
+    ],
+    "en": [
+     "While water is still running: fill clean containers, buckets and the bathtub.",
+     "Keep drinking water and service water clearly apart and label them.",
+     "Use drinking water for drinking and cooking first. Service water is enough for flushing the toilet.",
+     "If boiling is advised, bring water to a rolling boil and follow the supplier's instructions.",
+     "Save water: wet wipes, disposable tableware, few pots.",
+     "Clean or disinfect your hands before eating and after using the toilet."
+    ]
+   }
+  },
+  {
+   "id": "communication",
+   "title": {
+    "de": "Informationen und Kommunikation",
+    "en": "Information and communication"
+   },
+   "steps": {
+    "de": [
+     "Radio mit Batterie oder Kurbel einschalten und regionale Sender hören. Das Autoradio funktioniert ebenfalls.",
+     "Warn-Apps, Cell Broadcast, Lautsprecherdurchsagen und Aushänge beachten.",
+     "Mit der Familie vorab einen Treffpunkt und eine Kontaktperson außerhalb der Region vereinbaren.",
+     "Notrufnummern nur für Notfälle nutzen, damit Leitungen frei bleiben.",
+     "Gerüchte nicht weiterleiten. Informationen nur aus amtlichen oder bekannten Quellen übernehmen.",
+     "Fällt das Telefon aus, helfen Feuerwehrhäuser und örtliche Notfall-Anlaufstellen weiter."
+    ],
+    "en": [
+     "Turn on a battery or crank radio and listen to regional stations. A car radio works too.",
+     "Watch warning apps, cell broadcast, loudspeaker announcements and notices.",
+     "Agree on a meeting point and a contact person outside the region in advance.",
+     "Use emergency numbers only for emergencies so that lines stay free.",
+     "Do not pass on rumours. Rely on official or known sources only.",
+     "If phones fail, fire stations and local emergency information points can help."
+    ]
+   }
+  },
+  {
+   "id": "cold",
+   "title": {
+    "de": "Heizungsausfall und Kälte",
+    "en": "Heating failure and cold"
+   },
+   "steps": {
+    "de": [
+     "Alle halten sich in einem Raum auf, Türen schließen und Ritzen abdichten.",
+     "Mehrere dünne Schichten Kleidung, Mütze und Decken wärmen besser als eine dicke Schicht.",
+     "Regelmäßig kurz stoßlüften, besonders bei Kerzen oder Kaminfeuer.",
+     "Nur zugelassene Heizgeräte in Innenräumen verwenden und Abstand zu Brennbarem halten.",
+     "Warm essen und trinken, solange eine sichere Kochmöglichkeit besteht.",
+     "Bei längerem Frost Wasserleitungen vor dem Einfrieren schützen."
+    ],
+    "en": [
+     "Stay together in one room, close doors and seal gaps.",
+     "Several thin layers, a hat and blankets keep you warmer than one thick layer.",
+     "Air the room briefly and regularly, especially with candles or an open fire.",
+     "Use only heaters approved for indoor use and keep them away from anything flammable.",
+     "Have warm food and drinks as long as you can cook safely.",
+     "Protect water pipes from freezing during long frost."
+    ]
+   }
+  },
+  {
+   "id": "storm",
+   "title": {
+    "de": "Unwetter und Hochwasser",
+    "en": "Storms and flooding"
+   },
+   "steps": {
+    "de": [
+     "Bei Sturm und Gewitter im Gebäude bleiben, Fenster, Türen und Rollläden schließen.",
+     "Lose Gegenstände auf Balkon und Terrasse rechtzeitig sichern.",
+     "Bei Hochwasser: Keller und Tiefgaragen meiden, dort besteht Lebensgefahr.",
+     "Strom in gefährdeten Räumen rechtzeitig abschalten. Überflutete Räume nicht betreten.",
+     "Nicht durch überflutete Straßen gehen oder fahren.",
+     "Wichtige Dokumente und Vorräte in höhere Stockwerke bringen."
+    ],
+    "en": [
+     "Stay indoors during storms and thunderstorms and close windows, doors and shutters.",
+     "Secure loose items on balconies and terraces in good time.",
+     "In a flood: avoid basements and underground car parks, they are life-threatening.",
+     "Switch off power in rooms at risk in good time. Do not enter flooded rooms.",
+     "Do not walk or drive through flooded streets.",
+     "Move important documents and supplies to higher floors."
+    ]
+   }
+  },
+  {
+   "id": "evacuation",
+   "title": {
+    "de": "Haus verlassen",
+    "en": "Leaving home"
+   },
+   "steps": {
+    "de": [
+     "Nur nach Aufforderung der Behörden oder bei unmittelbarer Gefahr aufbrechen.",
+     "Notfallgepäck, Medikamente, Dokumente und Ausweise mitnehmen.",
+     "Gas, Wasser und Strom abstellen, sofern das gefahrlos möglich ist. Fenster und Türen schließen.",
+     "Nachbarn informieren und Hilfsbedürftige unterstützen.",
+     "Empfohlene Routen und Sammelstellen nutzen, keine Abkürzungen.",
+     "Bei Brand: keinen Aufzug benutzen, Türen hinter sich schließen, 112 anrufen."
+    ],
+    "en": [
+     "Leave only when told to by the authorities or in immediate danger.",
+     "Take your emergency bag, medicines, documents and identity cards.",
+     "Turn off gas, water and electricity if this is safe. Close windows and doors.",
+     "Tell your neighbours and support people who need help.",
+     "Use recommended routes and assembly points, no shortcuts.",
+     "In a fire: do not use lifts, close doors behind you, call 112."
+    ]
+   }
+  }
+ ]
+}
