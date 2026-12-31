@@ -1,0 +1,29 @@
+name: Checks
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Format, analyse, test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/setup
+      - name: Generated code is up to date
+        run: |
+          dart run build_runner build
+          git diff --exit-code
+      - name: Format
+        run: dart format --output=none --set-exit-if-changed lib test packages
+      - name: Analyse
+        run: flutter analyze
+      - name: Test calculation core
+        working-directory: packages/core_calc
+        run: dart test
+      - name: Test app
+        run: flutter test

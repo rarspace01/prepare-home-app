@@ -1,0 +1,601 @@
+{
+ "version": 1,
+ "lists": [
+  {
+   "id": "pharmacy",
+   "title": {
+    "de": "Hausapotheke",
+    "en": "First-aid cabinet"
+   },
+   "entries": [
+    {
+     "key": "pharmacy.prescription",
+     "title": {
+      "de": "Persönlich verordnete Medikamente (Vorrat für mind. 10 Tage)",
+      "en": "Personal prescription medicines (at least 10 days)"
+     },
+     "expires": true
+    },
+    {
+     "key": "pharmacy.painkiller",
+     "title": {
+      "de": "Schmerz- und fiebersenkendes Mittel",
+      "en": "Pain and fever reliever"
+     },
+     "expires": true
+    },
+    {
+     "key": "pharmacy.cold",
+     "title": {
+      "de": "Mittel gegen Erkältung und Husten",
+      "en": "Cold and cough remedy"
+     },
+     "expires": true
+    },
+    {
+     "key": "pharmacy.diarrhoea",
+     "title": {
+      "de": "Mittel gegen Durchfall",
+      "en": "Remedy for diarrhoea"
+     },
+     "expires": true
+    },
+    {
+     "key": "pharmacy.electrolytes",
+     "title": {
+      "de": "Elektrolytpulver",
+      "en": "Electrolyte powder"
+     },
+     "expires": true
+    },
+    {
+     "key": "pharmacy.nausea",
+     "title": {
+      "de": "Mittel gegen Übelkeit",
+      "en": "Remedy for nausea"
+     },
+     "expires": true
+    },
+    {
+     "key": "pharmacy.burngel",
+     "title": {
+      "de": "Salbe oder Gel für kleine Brandwunden und Insektenstiche",
+      "en": "Ointment for minor burns and insect bites"
+     },
+     "expires": true
+    },
+    {
+     "key": "pharmacy.disinfect_wound",
+     "title": {
+      "de": "Wunddesinfektionsmittel",
+      "en": "Wound disinfectant"
+     },
+     "expires": true
+    },
+    {
+     "key": "pharmacy.firstaid",
+     "title": {
+      "de": "Verbandkasten",
+      "en": "First-aid kit"
+     },
+     "expires": true
+    },
+    {
+     "key": "pharmacy.plasters",
+     "title": {
+      "de": "Pflaster in mehreren Größen",
+      "en": "Plasters in several sizes"
+     }
+    },
+    {
+     "key": "pharmacy.bandages",
+     "title": {
+      "de": "Mullbinden, Kompressen und Dreiecktuch",
+      "en": "Gauze bandages, compresses and triangular bandage"
+     }
+    },
+    {
+     "key": "pharmacy.thermometer",
+     "title": {
+      "de": "Fieberthermometer",
+      "en": "Clinical thermometer"
+     }
+    },
+    {
+     "key": "pharmacy.tweezers",
+     "title": {
+      "de": "Pinzette, Zeckenzange und Schere",
+      "en": "Tweezers, tick remover and scissors"
+     }
+    },
+    {
+     "key": "pharmacy.masks",
+     "title": {
+      "de": "Einmalhandschuhe und Atemschutzmasken",
+      "en": "Disposable gloves and respirator masks"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hygiene",
+   "title": {
+    "de": "Hygiene",
+    "en": "Hygiene"
+   },
+   "entries": [
+    {
+     "key": "hygiene.soap",
+     "title": {
+      "de": "Seife und Duschgel",
+      "en": "Soap and shower gel"
+     }
+    },
+    {
+     "key": "hygiene.toothcare",
+     "title": {
+      "de": "Zahnbürsten und Zahnpasta",
+      "en": "Toothbrushes and toothpaste"
+     }
+    },
+    {
+     "key": "hygiene.toiletpaper",
+     "title": {
+      "de": "Toilettenpapier",
+      "en": "Toilet paper"
+     }
+    },
+    {
+     "key": "hygiene.wipes",
+     "title": {
+      "de": "Feuchttücher für die Wäsche ohne Wasser",
+      "en": "Wet wipes for washing without water"
+     }
+    },
+    {
+     "key": "hygiene.sanitary",
+     "title": {
+      "de": "Menstruationsartikel",
+      "en": "Period products"
+     }
+    },
+    {
+     "key": "hygiene.diapers",
+     "title": {
+      "de": "Windeln oder Inkontinenzartikel, falls benötigt",
+      "en": "Nappies or incontinence products, if needed"
+     }
+    },
+    {
+     "key": "hygiene.handdisinfect",
+     "title": {
+      "de": "Händedesinfektionsmittel",
+      "en": "Hand sanitiser"
+     },
+     "expires": true
+    },
+    {
+     "key": "hygiene.paper",
+     "title": {
+      "de": "Haushaltspapier und Einweggeschirr",
+      "en": "Kitchen roll and disposable tableware"
+     }
+    },
+    {
+     "key": "hygiene.bags",
+     "title": {
+      "de": "Stabile Müllbeutel in verschiedenen Größen",
+      "en": "Sturdy bin bags in various sizes"
+     }
+    },
+    {
+     "key": "hygiene.camptoilet",
+     "title": {
+      "de": "Campingtoilette oder Eimer mit Deckel und Streu",
+      "en": "Camping toilet or lidded bucket with litter"
+     }
+    },
+    {
+     "key": "hygiene.waterstore",
+     "title": {
+      "de": "Behälter für Brauchwasser (Kanister, Eimer)",
+      "en": "Containers for service water (canisters, buckets)"
+     }
+    },
+    {
+     "key": "hygiene.cleaner",
+     "title": {
+      "de": "Reinigungsmittel und Haushaltshandschuhe",
+      "en": "Cleaning agents and rubber gloves"
+     }
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": {
+    "de": "Strom und Licht",
+    "en": "Power and light"
+   },
+   "entries": [
+    {
+     "key": "power.torch",
+     "title": {
+      "de": "Taschenlampe oder Stirnlampe je Person",
+      "en": "Torch or head torch per person"
+     }
+    },
+    {
+     "key": "power.batteries",
+     "title": {
+      "de": "Ersatzbatterien in passenden Größen",
+      "en": "Spare batteries in the right sizes"
+     },
+     "expires": true
+    },
+    {
+     "key": "power.radio",
+     "title": {
+      "de": "Radio mit Batterie-, Kurbel- oder Solarbetrieb",
+      "en": "Battery, crank or solar powered radio"
+     }
+    },
+    {
+     "key": "power.powerbank",
+     "title": {
+      "de": "Geladene Powerbank mit passenden Kabeln",
+      "en": "Charged power bank with matching cables"
+     }
+    },
+    {
+     "key": "power.candles",
+     "title": {
+      "de": "Kerzen oder Teelichter mit sicherer Unterlage",
+      "en": "Candles or tea lights with a safe holder"
+     }
+    },
+    {
+     "key": "power.matches",
+     "title": {
+      "de": "Streichhölzer und Feuerzeug",
+      "en": "Matches and lighter"
+     }
+    },
+    {
+     "key": "power.cooker",
+     "title": {
+      "de": "Campingkocher (nur im Freien verwenden)",
+      "en": "Camping stove (outdoor use only)"
+     }
+    },
+    {
+     "key": "power.fuel",
+     "title": {
+      "de": "Brennstoff für den Kocher, sicher gelagert",
+      "en": "Fuel for the stove, stored safely"
+     }
+    },
+    {
+     "key": "power.blankets",
+     "title": {
+      "de": "Warme Decken oder Schlafsäcke",
+      "en": "Warm blankets or sleeping bags"
+     }
+    },
+    {
+     "key": "power.clothing",
+     "title": {
+      "de": "Warme Kleidung griffbereit",
+      "en": "Warm clothes within reach"
+     }
+    },
+    {
+     "key": "power.cash",
+     "title": {
+      "de": "Bargeld in kleinen Scheinen und Münzen",
+      "en": "Cash in small notes and coins"
+     }
+    },
+    {
+     "key": "power.generator",
+     "title": {
+      "de": "Notstromerzeuger geprüft und fachgerecht angeschlossen",
+      "en": "Generator tested and professionally connected"
+     },
+     "onlyForHouse": true
+    },
+    {
+     "key": "power.generatorfuel",
+     "title": {
+      "de": "Kraftstoff für den Notstromerzeuger",
+      "en": "Fuel for the generator"
+     },
+     "expires": true,
+     "onlyForHouse": true
+    }
+   ]
+  },
+  {
+   "id": "documents",
+   "title": {
+    "de": "Dokumente",
+    "en": "Documents"
+   },
+   "entries": [
+    {
+     "key": "documents.folder",
+     "title": {
+      "de": "Dokumentenmappe an festem, bekanntem Platz",
+      "en": "Document folder in a fixed, known place"
+     }
+    },
+    {
+     "key": "documents.ids",
+     "title": {
+      "de": "Ausweise und Reisepässe gültig",
+      "en": "Identity cards and passports valid"
+     },
+     "expires": true
+    },
+    {
+     "key": "documents.family",
+     "title": {
+      "de": "Geburts-, Heirats- und Sterbeurkunden",
+      "en": "Birth, marriage and death certificates"
+     }
+    },
+    {
+     "key": "documents.property",
+     "title": {
+      "de": "Grundbuchauszug oder Mietvertrag",
+      "en": "Land register extract or rental contract"
+     }
+    },
+    {
+     "key": "documents.insurance",
+     "title": {
+      "de": "Versicherungspolicen",
+      "en": "Insurance policies"
+     }
+    },
+    {
+     "key": "documents.income",
+     "title": {
+      "de": "Renten-, Einkommens- und Steuerbescheide",
+      "en": "Pension, income and tax statements"
+     }
+    },
+    {
+     "key": "documents.qualifications",
+     "title": {
+      "de": "Zeugnisse und Qualifikationsnachweise",
+      "en": "Certificates and qualifications"
+     }
+    },
+    {
+     "key": "documents.medical",
+     "title": {
+      "de": "Impfpass und Medikationsplan",
+      "en": "Vaccination record and medication plan"
+     }
+    },
+    {
+     "key": "documents.directives",
+     "title": {
+      "de": "Vollmachten und Patientenverfügung",
+      "en": "Powers of attorney and advance directive"
+     }
+    },
+    {
+     "key": "documents.contacts",
+     "title": {
+      "de": "Wichtige Telefonnummern auf Papier",
+      "en": "Important phone numbers on paper"
+     }
+    },
+    {
+     "key": "documents.copies",
+     "title": {
+      "de": "Kopien an einem zweiten Ort oder verschlüsselt gesichert",
+      "en": "Copies in a second place or stored encrypted"
+     }
+    }
+   ]
+  },
+  {
+   "id": "luggage",
+   "title": {
+    "de": "Notfallgepäck",
+    "en": "Emergency bag"
+   },
+   "entries": [
+    {
+     "key": "luggage.backpack",
+     "title": {
+      "de": "Rucksack je Person, griffbereit",
+      "en": "Backpack per person, within reach"
+     }
+    },
+    {
+     "key": "luggage.medkit",
+     "title": {
+      "de": "Persönliche Medikamente und kleines Verbandset",
+      "en": "Personal medicines and small first-aid set"
+     },
+     "expires": true
+    },
+    {
+     "key": "luggage.docs",
+     "title": {
+      "de": "Dokumentenmappe zum Mitnehmen",
+      "en": "Document folder ready to take along"
+     }
+    },
+    {
+     "key": "luggage.food",
+     "title": {
+      "de": "Haltbare Verpflegung für zwei Tage",
+      "en": "Long-life food for two days"
+     },
+     "expires": true
+    },
+    {
+     "key": "luggage.water",
+     "title": {
+      "de": "Trinkflasche und Wasser",
+      "en": "Drinking bottle and water"
+     }
+    },
+    {
+     "key": "luggage.clothes",
+     "title": {
+      "de": "Kleidung und Unterwäsche für einige Tage",
+      "en": "Clothes and underwear for a few days"
+     }
+    },
+    {
+     "key": "luggage.rain",
+     "title": {
+      "de": "Regenschutz und feste Schuhe",
+      "en": "Rainwear and sturdy shoes"
+     }
+    },
+    {
+     "key": "luggage.sleeping",
+     "title": {
+      "de": "Schlafsack oder Decke",
+      "en": "Sleeping bag or blanket"
+     }
+    },
+    {
+     "key": "luggage.toiletries",
+     "title": {
+      "de": "Waschzeug für einige Tage",
+      "en": "Toiletries for a few days"
+     }
+    },
+    {
+     "key": "luggage.light",
+     "title": {
+      "de": "Taschenlampe und kleines Radio",
+      "en": "Torch and small radio"
+     }
+    },
+    {
+     "key": "luggage.dishes",
+     "title": {
+      "de": "Besteck, Tasse und Dosenöffner",
+      "en": "Cutlery, mug and tin opener"
+     }
+    },
+    {
+     "key": "luggage.child",
+     "title": {
+      "de": "Namensschild und Kontaktdaten für Kinder",
+      "en": "Name tag and contact details for children"
+     }
+    },
+    {
+     "key": "luggage.pet",
+     "title": {
+      "de": "Transportbox, Leine und Futter für Haustiere",
+      "en": "Carrier, lead and food for pets"
+     }
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "title": {
+    "de": "Sicherheit im Haus",
+    "en": "Safety at home"
+   },
+   "entries": [
+    {
+     "key": "safety.smoke",
+     "title": {
+      "de": "Rauchmelder in Schlafräumen und Fluren getestet",
+      "en": "Smoke alarms in bedrooms and hallways tested"
+     },
+     "expires": true
+    },
+    {
+     "key": "safety.extinguisher",
+     "title": {
+      "de": "Feuerlöscher vorhanden und geprüft",
+      "en": "Fire extinguisher available and inspected"
+     },
+     "expires": true
+    },
+    {
+     "key": "safety.fireblanket",
+     "title": {
+      "de": "Löschdecke in der Küche",
+      "en": "Fire blanket in the kitchen"
+     }
+    },
+    {
+     "key": "safety.shutoffs",
+     "title": {
+      "de": "Absperrhähne für Wasser und Gas sowie Sicherungskasten bekannt",
+      "en": "Water and gas shut-offs and fuse box known to all"
+     }
+    },
+    {
+     "key": "safety.meeting",
+     "title": {
+      "de": "Treffpunkt und Kontaktperson vereinbart",
+      "en": "Meeting point and contact person agreed"
+     }
+    },
+    {
+     "key": "safety.warnapp",
+     "title": {
+      "de": "Warn-App eingerichtet und Sirenensignale bekannt",
+      "en": "Warning app set up and siren signals known"
+     }
+    },
+    {
+     "key": "safety.tools",
+     "title": {
+      "de": "Werkzeug, Klebeband und Plane",
+      "en": "Tools, adhesive tape and tarpaulin"
+     }
+    },
+    {
+     "key": "safety.co",
+     "title": {
+      "de": "Kohlenmonoxid-Melder bei Kamin, Ofen oder Gastherme",
+      "en": "Carbon monoxide alarm near fireplace, stove or gas boiler"
+     },
+     "expires": true
+    },
+    {
+     "key": "safety.backflow",
+     "title": {
+      "de": "Rückstausicherung geprüft",
+      "en": "Backwater valve checked"
+     },
+     "expires": true,
+     "onlyForHouse": true
+    },
+    {
+     "key": "safety.roof",
+     "title": {
+      "de": "Dach, Regenrinnen und Kellerschächte kontrolliert",
+      "en": "Roof, gutters and basement shafts checked"
+     },
+     "onlyForHouse": true
+    },
+    {
+     "key": "safety.heating",
+     "title": {
+      "de": "Alternative Heizmöglichkeit, z. B. Kamin mit Brennholz",
+      "en": "Alternative heating, e.g. fireplace with firewood"
+     },
+     "onlyForHouse": true
+    }
+   ]
+  }
+ ]
+}

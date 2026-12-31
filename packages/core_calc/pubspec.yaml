@@ -1,0 +1,16 @@
+name: core_calc
+description: Pure calculation core (need, reach, preparedness check dates, date parser).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.10.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.0
+
+# Bundled by the app; this package itself has no Flutter dependency.
+flutter:
+  assets:
+    - assets/need_table_v1.json

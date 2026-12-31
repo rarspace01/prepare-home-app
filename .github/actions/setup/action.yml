@@ -1,0 +1,23 @@
+name: Set up Flutter
+description: Checks out the pinned Flutter release and fetches packages
+inputs:
+  flutter-version:
+    description: Flutter release tag
+    default: 3.50.4
+runs:
+  using: composite
+  steps:
+    - name: Install Flutter
+      shell: bash
+      run: |
+        git clone --quiet --depth 1 --branch "$VERSION" \
+          https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter"
+        echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+      env:
+        VERSION: ${{ inputs.flutter-version }}
+    - name: Fetch packages
+      shell: bash
+      run: |
+        flutter config --no-analytics
+        flutter pub get --enforce-lockfile
+        (cd packages/core_calc && dart pub get)

@@ -1,0 +1,446 @@
+{
+  "@@locale": "de",
+  "appTitle": "Vorratswacht",
+  "tabOverview": "Übersicht",
+  "tabStock": "Vorrat",
+  "tabLists": "Listen",
+  "tabMore": "Mehr",
+  "cancel": "Abbrechen",
+  "save": "Speichern",
+  "add": "Hinzufügen",
+  "edit": "Bearbeiten",
+  "delete": "Löschen",
+  "undo": "Rückgängig",
+  "next": "Weiter",
+  "allow": "Erlauben",
+  "name": "Name",
+  "fieldRequired": "Bitte ausfüllen",
+  "positiveNumber": "Zahl größer als 0 eingeben",
+  "disclaimer": "Dies ist keine amtliche Anwendung. Im Ernstfall gelten immer die Anweisungen der Behörden und Einsatzkräfte.",
+  "disclaimerShort": "Keine amtliche Anwendung. Im Ernstfall gelten die Anweisungen der Behörden.",
+  "welcomeTitle": "Willkommen bei Vorratswacht",
+  "welcomeText": "Für wen planst du? Daraus berechnet die App, was dein Haushalt braucht und wie lange dein Vorrat reicht.",
+  "start": "Los geht’s",
+  "restoreInstead": "Stattdessen Backup wiederherstellen",
+  "household": "Haushalt",
+  "persons": "Personen",
+  "needOnePerson": "Mindestens eine Person ist nötig.",
+  "ageInfant": "Säuglinge (unter 1 Jahr)",
+  "ageToddler": "Kinder 1–3 Jahre",
+  "agePreschool": "Kinder 4–6 Jahre",
+  "ageChild": "Kinder 7–9 Jahre",
+  "agePreteen": "Kinder 10–12 Jahre",
+  "ageTeen": "Jugendliche 13–18 Jahre",
+  "ageAdult": "Erwachsene",
+  "ageSenior": "Ältere Menschen (ab 65)",
+  "infantHint": "Für Säuglinge ist nur Wasser eingerechnet. Säuglingsnahrung und Windeln bitte selbst nach Bedarf einplanen.",
+  "pregnancyTitle": "Schwangerschaft und Stillzeit",
+  "pregnant": "Schwanger",
+  "breastfeeding": "Stillend",
+  "pets": "Haustiere",
+  "petDog": "Hunde",
+  "petCat": "Katzen",
+  "petSmall": "Kleintiere",
+  "petBird": "Vögel",
+  "dietTitle": "Ernährung",
+  "dietStandard": "Standard",
+  "dietVegetarian": "Vegetarisch",
+  "dietVegan": "Vegan",
+  "veganHint": "Die vegane Tabelle ist aus der vegetarischen abgeleitet und nicht offiziell.",
+  "dwellingTitle": "Wohnform",
+  "dwellingFlat": "Wohnung",
+  "dwellingHouse": "Haus",
+  "periodTitle": "Vorsorgezeitraum: {days} Tage",
+  "@periodTitle": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "periodHint": "Empfohlen werden 10 Tage. Schon ein Vorrat für 3 Tage hilft.",
+  "daysCount": "{count, plural, =1{1 Tag} other{{count} Tage}}",
+  "@daysCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groupWater": "Trinkwasser",
+  "groupCereals": "Getreide, Brot, Kartoffeln",
+  "groupVegetables": "Gemüse, Pilze",
+  "groupFruit": "Obst, Nüsse",
+  "groupDairy": "Milch und Milchprodukte",
+  "groupDairyVegan": "Pflanzliche Milchalternativen",
+  "groupProtein": "Eier, Fleisch, Fisch",
+  "groupProteinVegetarian": "Eier, Fleischalternativen",
+  "groupProteinVegan": "Hülsenfrüchte, Tofu, Fleischalternativen",
+  "groupFats": "Fette, Öle",
+  "groupPetFood": "Tierfutter",
+  "reachTitle": "Dein Vorrat reicht für",
+  "reachGoal": "Ziel: {days} Tage",
+  "@reachGoal": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "limitedBy": "Als Erstes geht aus: {group}",
+  "@limitedBy": {
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "goalReached": "Ziel in allen Gruppen erreicht",
+  "stockByGroup": "Vorrat nach Gruppen",
+  "haveOfNeed": "{have} von {need}",
+  "@haveOfNeed": {
+    "placeholders": {
+      "have": {
+        "type": "String"
+      },
+      "need": {
+        "type": "String"
+      }
+    }
+  },
+  "unofficialHint": "Die amtliche Tabelle gilt für einen Erwachsenen. Umrechnungen nach Alter, Schwangerschaft, Haustieren und veganer Ernährung sind Schätzwerte und nicht offiziell.",
+  "due": "Fällig",
+  "nothingDue": "Nichts fällig.",
+  "soon": "Läuft bald ab",
+  "showAllCount": "Alle {count} anzeigen",
+  "@showAllCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checklist": "Checkliste",
+  "checklists": "Checklisten",
+  "shopping": "Einkaufsliste",
+  "bestBefore": "MHD",
+  "useBy": "Verbrauchsdatum",
+  "bestBeforeHint": "Mindesthaltbarkeitsdatum: danach oft noch gut. Zählt weiter zum Vorrat.",
+  "useByHint": "Nach diesem Tag nicht mehr verzehren. Zählt dann nicht mehr zum Vorrat.",
+  "expiredSince": "{days, plural, =1{gestern abgelaufen} other{seit {days} Tagen abgelaufen}}",
+  "@expiredSince": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "expiresToday": "läuft heute ab",
+  "expiresIn": "{days, plural, =1{noch 1 Tag} other{noch {days} Tage}}",
+  "@expiresIn": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "expiredBestBefore": "Ansehen, riechen, probieren: oft noch genießbar.",
+  "expiredUseBy": "Nicht mehr verzehren. Zählt nicht zum Vorrat.",
+  "noDate": "Kein Datum",
+  "addItem": "Artikel hinzufügen",
+  "editItem": "Artikel bearbeiten",
+  "stockEmpty": "Noch kein Vorrat erfasst. Füge den ersten Artikel hinzu oder scanne einen Barcode.",
+  "sort": "Sortieren",
+  "sortDate": "Nach Ablaufdatum",
+  "sortGroup": "Nach Gruppe",
+  "sortName": "Nach Name",
+  "swipeHint": "Nach links wischen: eine Packung ausbuchen. Nach rechts: alle. Lange drücken für mehr.",
+  "consumeOne": "Eine Packung ausbuchen",
+  "consumeSome": "Mehrere ausbuchen …",
+  "consumeAll": "Alle ausbuchen",
+  "consumeAction": "Ausbuchen",
+  "consumed": "{count, plural, =1{1 Packung {name} ausgebucht} other{{count} Packungen {name} ausgebucht}}",
+  "@consumed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deletedName": "„{name}“ gelöscht",
+  "@deletedName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "actionsFor": "Aktionen für {name}",
+  "@actionsFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "lessOf": "{name} verringern",
+  "@lessOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "moreOf": "{name} erhöhen",
+  "@moreOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "groupLabel": "Vorratsgruppe",
+  "packSize": "Menge je Packung",
+  "unit": "Einheit",
+  "packSizeHint": "Bei Konserven das Abtropfgewicht angeben. Ein Ei wiegt etwa 60 g.",
+  "packs": "Packungen",
+  "dateTitle": "Haltbarkeit",
+  "chooseDate": "Datum wählen",
+  "removeDate": "Datum entfernen",
+  "scanDate": "Datum scannen",
+  "dateNotFound": "Kein Datum erkannt. Bitte von Hand eingeben.",
+  "dateConfirm": "Welches Datum stimmt?",
+  "monthOnly": "nur Monat erkannt, Monatsende angenommen",
+  "noneOfThese": "Keines davon",
+  "noteOptional": "Notiz (optional)",
+  "scanBarcode": "Barcode scannen",
+  "enterBarcode": "Barcode eintippen",
+  "torch": "Licht ein/aus",
+  "cameraError": "Kamera nicht verfügbar. Bitte Zugriff in den Systemeinstellungen erlauben.",
+  "offTitle": "Produktsuche bei Open Food Facts",
+  "offQuestion": "Dieses Produkt ist auf dem Gerät noch nicht bekannt. Soll die App den Namen bei Open Food Facts nachschlagen?\n\nDabei wird nur der Barcode gesendet. Wie bei jedem Internetzugriff sieht der Dienst auch deine IP-Adresse. Die Entscheidung gilt für alle Scans und lässt sich in den Einstellungen ändern.",
+  "offAccept": "Nachschlagen",
+  "offDecline": "Nein",
+  "offDisabled": "Produktsuche ist aus. Bitte von Hand eingeben.",
+  "offOffline": "Open Food Facts ist nicht erreichbar. Bitte von Hand eingeben.",
+  "offUnknown": "Produkt nicht gefunden. Bitte von Hand eingeben.",
+  "offSettingHint": "Sendet beim Scannen unbekannter Produkte nur den Barcode.",
+  "doneOf": "{done} von {total} erledigt",
+  "@doneOf": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "addEntry": "Eintrag hinzufügen",
+  "editNamed": "{name}: Notiz und Datum bearbeiten",
+  "@editNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "expiry": "Ablauf/Prüfung:",
+  "setExpiry": "Ablauf- oder Prüfdatum",
+  "shoppingEmpty": "Die Liste ist leer. Unten siehst du, was zum Ziel noch fehlt.",
+  "shoppingSwipeHint": "Nach rechts wischen: in den Bestand übernehmen. Nach links: löschen.",
+  "moveToStock": "In Bestand übernehmen",
+  "shareList": "Liste teilen",
+  "qtyOptional": "Menge (optional)",
+  "groupOptional": "Vorratsgruppe (optional)",
+  "gapTitle": "Das fehlt noch",
+  "gapNone": "Dein Vorrat deckt das Ziel in allen Gruppen.",
+  "missing": "Es fehlen {amount}",
+  "@missing": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "addNamed": "{name} auf die Einkaufsliste",
+  "@addNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "addedName": "„{name}“ steht auf der Einkaufsliste",
+  "@addedName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "checkTitle": "Halbjährlicher Vorratscheck",
+  "checkDueText": "Fünf kurze Fragen, dann ist wieder alles aktuell.",
+  "checkIntro": "Zweimal im Jahr, am zweiten Donnerstag im März und September, lohnt sich ein kurzer Blick auf den Vorrat.",
+  "checkHousehold": "Stimmt der Haushalt noch?",
+  "checkReach": "Reicht der Vorrat?",
+  "checkDue": "Läuft etwas bald ab?",
+  "checkUndated": "Fehlt irgendwo ein Datum?",
+  "checkTasks": "Offene Aufgaben außerhalb von Lebensmitteln?",
+  "personsCount": "{count, plural, =1{1 Person} other{{count} Personen}}",
+  "@personsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "petsCount": "{count, plural, =0{keine Haustiere} =1{1 Haustier} other{{count} Haustiere}}",
+  "@petsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkDueResult": "{expired} abgelaufen, {soon} bald fällig",
+  "@checkDueResult": {
+    "placeholders": {
+      "expired": {
+        "type": "int"
+      },
+      "soon": {
+        "type": "int"
+      }
+    }
+  },
+  "itemsWithoutDate": "{count, plural, =0{Alle Artikel haben ein Datum} =1{1 Artikel ohne Datum} other{{count} Artikel ohne Datum}}",
+  "@itemsWithoutDate": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openTasks": "{count, plural, =0{Alles erledigt} =1{1 offener Checklisten-Eintrag} other{{count} offene Checklisten-Einträge}}",
+  "@openTasks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkFinish": "Check abschließen",
+  "checkDone": "Vorratscheck abgeschlossen",
+  "lastCheck": "Letzter Check: {date}",
+  "@lastCheck": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "nextCheck": "Nächster Termin: {date}",
+  "@nextCheck": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "checkSettingHint": "Erinnerung im März und September",
+  "settings": "Einstellungen",
+  "language": "Sprache",
+  "languageSystem": "System",
+  "reminders": "Erinnerungen",
+  "leadTimes": "Vorwarnzeiten vor dem Ablauf",
+  "leadTimesHint": "Am Ablauftag und danach täglich wird immer erinnert, bis der Artikel erledigt ist.",
+  "notifyTime": "Uhrzeit (ungefähr)",
+  "notificationsDenied": "Benachrichtigungen sind nicht erlaubt. Fällige Artikel siehst du nur hier in der App unter „Übersicht“.",
+  "notificationsOpenSettings": "Bitte in den Systemeinstellungen erlauben.",
+  "autoShopping": "Ausgebuchtes auf die Einkaufsliste",
+  "autoShoppingHint": "Setzt jeden ausgebuchten Artikel automatisch auf die Liste.",
+  "privacy": "Datenschutz",
+  "privacyText": "Alle Daten bleiben auf deinem Gerät. Es gibt kein Konto, keine Werbung, kein Tracking und keinen eigenen Server. Fotos für den Datumsscan werden auf dem Gerät ausgewertet und danach gelöscht.\n\nNur wenn du der Produktsuche zustimmst, fragt die App unbekannte Barcodes bei Open Food Facts ab. Die Zustimmung kannst du jederzeit in den Einstellungen widerrufen.",
+  "backup": "Backup",
+  "backupIntro": "Das Backup enthält Haushalt, Bestand, Checklisten, Einkaufsliste und Einstellungen als JSON-Datei.",
+  "backupShare": "Backup teilen",
+  "backupSave": "Als Datei speichern",
+  "backupSaved": "Backup gespeichert",
+  "backupPlain": "Die Datei ist nicht verschlüsselt. Bewahre sie sicher auf.",
+  "backupTooNew": "Das Backup stammt aus einer neueren App-Version. Bitte die App aktualisieren.",
+  "backupInvalid": "Die Datei ist kein gültiges Backup. Es wurde nichts geändert.",
+  "backupFailed": "Das hat nicht geklappt. Bitte erneut versuchen.",
+  "restore": "Wiederherstellen",
+  "chooseFile": "Datei auswählen",
+  "importTitle": "Backup einspielen?",
+  "importQuestion": "Backup vom {date} mit {count, plural, =1{1 Artikel} other{{count} Artikeln}}.\n\nZusammenführen behält deine Daten und übernimmt neuere Einträge aus dem Backup.\n\nÜberschreiben ersetzt alle Daten in der App.",
+  "@importQuestion": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importMerge": "Zusammenführen",
+  "importOverwrite": "Überschreiben",
+  "importDone": "Backup eingespielt",
+  "guide": "Notfallanleitung",
+  "about": "Info und Datenschutz",
+  "sources": "Quellen",
+  "sourcesText": "Übernommen wurden nur die Mengen je Lebensmittelgruppe. Texte und Anleitungen in dieser App sind eigene Formulierungen. Produktdaten: Open Food Facts, Open Database License (ODbL).",
+  "licenses": "Open-Source-Lizenzen",
+  "notifyChannel": "Ablauf und Vorratscheck",
+  "notifyChannelHint": "Erinnert an ablaufende Artikel und den Vorratscheck",
+  "notifyTitleDue": "{count, plural, =1{1 Eintrag fällig} other{{count} Einträge fällig}}",
+  "@notifyTitleDue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifyTitleSoon": "Läuft bald ab",
+  "notifyExpired": "Abgelaufen: {names}",
+  "@notifyExpired": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyToday": "Läuft heute ab: {names}",
+  "@notifyToday": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "notifySoon": "Läuft bald ab: {names}",
+  "@notifySoon": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyCheck": "Zeit für den halbjährlichen Vorratscheck.",
+  "andMore": "{names} und {count} weitere",
+  "@andMore": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}
