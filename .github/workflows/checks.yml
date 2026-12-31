@@ -24,8 +24,6 @@ jobs:
         run: flutter analyze
       - name: Test calculation core
         working-directory: packages/core_calc
-        run: |
-          dart pub get
-          dart test
+        run: dart test
       - name: Test app
         run: flutter test

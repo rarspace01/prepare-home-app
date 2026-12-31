@@ -20,3 +20,4 @@ runs:
       run: |
         flutter config --no-analytics
         flutter pub get --enforce-lockfile
+        (cd packages/core_calc && dart pub get)
